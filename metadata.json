@@ -1,0 +1,6 @@
+{
+  "name": "TransferLab — MobileNetV2 va CIFAR-10",
+  "description": "MobileNetV2 va CIFAR-10 asosida Transfer Learning amaliy laboratoriyasi: ma'lumotlarni preprotsessing qilish, qatlamlarni sozlash, o'qitish jarayoni va natijalarni baholash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
